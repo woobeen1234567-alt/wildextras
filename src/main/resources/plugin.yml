@@ -1,0 +1,11 @@
+name: WildExtras
+version: 1.0.0
+main: kr.wildextras.WildExtras
+api-version: "26.4"
+softdepend: [LandClaim]
+description: 땅 팔기 + 자동 재심기
+commands:
+  땅팔기:
+    description: 내 땅을 팔고 환급받기
+    usage: /땅팔기
+    aliases: [landsell, sellland]
